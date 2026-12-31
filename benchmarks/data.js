@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1791499785591,
-  "repoUrl": "https://github.com/textlint/textlint",
+  "lastUpdate": 1798719715113,
+  "repoUrl": "https://github.com/hy20191108/textlint",
   "entries": {
     "Benchmark": [
       {
@@ -122429,6 +122429,48 @@ window.BENCHMARK_DATA = {
             "name": "npm run bench:jtf-style",
             "value": 0.7425736034200001,
             "range": "± 0.01655710499999996",
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "azu@users.noreply.github.com",
+            "name": "azu",
+            "username": "azu"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1aa9e50773d27021697d35415e2580c17b8eb060",
+          "message": "Merge branch 'master' into fix/windows-scoped-package-resolution",
+          "timestamp": "2026-12-31T21:20:25+09:00",
+          "tree_id": "9d5b392ae37b8f7b3313ebd247164c7bf95f02bd",
+          "url": "https://github.com/hy20191108/textlint/commit/1aa9e50773d27021697d35415e2580c17b8eb060"
+        },
+        "date": 1798719705833,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "npm run bench:self",
+            "value": 0.22253965788000002,
+            "range": "± 0.206190572",
+            "unit": "seconds"
+          },
+          {
+            "name": "npm run bench:technical-writing",
+            "value": 0.63492938828,
+            "range": "± 0.019401420999999974",
+            "unit": "seconds"
+          },
+          {
+            "name": "npm run bench:jtf-style",
+            "value": 0.30689505388000005,
+            "range": "± 0.017431273000000025",
             "unit": "seconds"
           }
         ]
